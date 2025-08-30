@@ -1,0 +1,6 @@
+projectKey=treinamento_github_copilot
+serverUrl=http://localhost:9000
+serverVersion=25.8.0.112029
+dashboardUrl=http://localhost:9000/dashboard?id=treinamento_github_copilot
+ceTaskId=01bfeac9-3270-4c2e-affb-9d9839f49595
+ceTaskUrl=http://localhost:9000/api/ce/task?id=01bfeac9-3270-4c2e-affb-9d9839f49595
